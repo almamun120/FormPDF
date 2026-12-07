@@ -1,0 +1,14 @@
+{
+  "name": "PDF Form Studio",
+  "short_name": "Form Studio",
+  "description": "Turn scanned PDFs into fillable AcroForm PDFs – offline, in your browser.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#0f172a",
+  "theme_color": "#0f172a",
+  "icons": [
+    { "src": "./icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}
